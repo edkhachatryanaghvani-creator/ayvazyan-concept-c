@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayvazyan &amp; Partners — Redesign concept 03</title>
+<meta name="description" content="Redesign concept by Eduard Khachatryan. Not the official website of Ayvazyan & Partners.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4F0E8;--card:#FBF9F4;--ink:#1A1714;--soft:#6F675E;--line:rgba(26,23,20,.16);
+  --ac:#8A1C2B;--ac2:#C9A27A;
+  --s:'Newsreader',Georgia,serif;--b:'Inter',system-ui,sans-serif;
+  --pad:clamp(20px,4.5vw,72px);--ease:cubic-bezier(.2,.8,.2,1);
+  --ab-bg:#FBF9F4;--ab-ink:#1A1714;--ab-soft:#6F675E;--ab-accent:#8A1C2B;--ab-on-accent:#fff;--ab-line:rgba(26,23,20,.25);--ab-radius:4px;--ab-head:'Noto Serif Armenian',serif;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--b);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{max-width:1440px;margin:0 auto;padding-inline:var(--pad)}
+.k{font:500 12px/1 var(--b);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.k b{color:var(--ac);font-weight:600;margin-right:10px}
+.ribbon{border-bottom:1px solid var(--line);font:400 12.5px/1.4 var(--b);text-align:center;padding:9px var(--pad);color:var(--soft)}
+.ribbon i{font-family:var(--s);font-size:14px;color:var(--ink)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(244,240,232,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:78px}
+.nav{display:flex;gap:28px;font:500 14px var(--b)}
+.nav a{color:var(--soft);transition:color .2s}.nav a:hover{color:var(--ink)}
+.logo{font:400 26px/1 var(--s);letter-spacing:-.01em;text-align:center;white-space:nowrap}
+.logo i{color:var(--ac)}
+.hd__r{display:flex;justify-content:flex-end;align-items:center;gap:22px;font:500 14px var(--b)}
+.lang{color:var(--soft)}.lang b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:12px;height:46px;padding:0 22px;border:1px solid var(--ink);border-radius:999px;font:500 14px var(--b);transition:background .25s,color .25s;cursor:pointer;background:none;color:var(--ink)}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn--ac{background:var(--ac);border-color:var(--ac);color:#fff}.btn--ac:hover{background:var(--ink);border-color:var(--ink)}
+.btn svg{width:16px;height:16px}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:none;cursor:pointer;align-items:center;justify-content:center}
+.burger span{width:16px;height:1.5px;background:var(--ink);box-shadow:0 5px 0 var(--ink),0 -5px 0 var(--ink)}
+
+/* hero */
+.hero{padding:clamp(56px,7vw,110px) 0 0;text-align:center}
+.hero h1{font:300 clamp(52px,8.2vw,136px)/.98 var(--s);letter-spacing:-.035em;margin:28px auto 0;max-width:15ch}
+.hero h1 em{font-style:italic;color:var(--ac)}
+.hero__sub{display:grid;grid-template-columns:1fr auto 1fr;gap:var(--pad);align-items:end;margin-top:clamp(40px,5vw,64px);text-align:left}
+.hero__sub p{margin:0;max-width:36ch;font-size:17px;color:var(--soft)}
+.hero__sub .r{justify-self:end;text-align:right}
+.fig{margin:clamp(40px,5vw,72px) 0 0;position:relative}
+.fig__i{height:clamp(320px,42vw,620px);background:url(shared/img/hero-training.jpg) center 28%/cover;filter:sepia(.25) saturate(.8) contrast(1.02)}
+.fig figcaption{display:flex;justify-content:space-between;gap:20px;padding-top:12px;font:italic 400 15px var(--s);color:var(--soft);text-align:left}
+
+/* chapter */
+.ch{padding-top:clamp(90px,11vw,170px)}
+.ch__h{display:grid;grid-template-columns:1fr 2fr;gap:var(--pad);border-top:1px solid var(--ink);padding-top:22px;margin-bottom:clamp(40px,5vw,72px)}
+.ch__h h2{font:300 clamp(38px,4.8vw,76px)/1.02 var(--s);letter-spacing:-.03em;margin:0;max-width:18ch}
+.ch__h h2 em{font-style:italic;color:var(--ac)}
+
+/* clients */
+.cls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;font:300 clamp(24px,2.6vw,40px)/1.25 var(--s);letter-spacing:-.01em;text-align:center;max-width:1100px;margin:0 auto}
+.cls span{padding:0 18px;position:relative}
+.cls span:not(:last-child)::after{content:"·";position:absolute;right:-5px;color:var(--ac2)}
+.cls__k{text-align:center;margin-bottom:28px}
+
+/* lead paragraph */
+.lede{display:grid;grid-template-columns:1fr 2fr;gap:var(--pad)}
+.lede p{font:300 clamp(26px,2.8vw,42px)/1.25 var(--s);letter-spacing:-.015em;margin:0}
+.lede p em{font-style:italic;color:var(--ac)}
+.dropcols{columns:2;column-gap:48px;margin-top:40px;color:var(--soft);font-size:16.5px}
+.lede .dropcols p{margin:0 0 14px;font:400 16.5px/1.65 var(--b);color:var(--soft);letter-spacing:0}
+
+/* included list */
+.inc{list-style:none;margin:0;padding:0;counter-reset:i}
+.inc li{display:grid;grid-template-columns:1fr 2fr 1.2fr;gap:var(--pad);padding:28px 0;border-top:1px solid var(--line);align-items:baseline;transition:padding .4s var(--ease)}
+.inc li:last-child{border-bottom:1px solid var(--line)}
+.inc li:hover{padding-left:16px}
+.inc .n{font:italic 400 22px var(--s);color:var(--ac)}
+.inc h3{font:400 clamp(26px,2.5vw,38px)/1.1 var(--s);letter-spacing:-.02em;margin:0}
+.inc p{margin:0;color:var(--soft)}
+
+/* topics */
+.tps{display:grid;grid-template-columns:1.1fr 1fr;gap:var(--pad);align-items:start}
+.tps__img{aspect-ratio:3/2;background:url(shared/img/stay-audience.jpg) center/cover;filter:sepia(.2) saturate(.85)}
+.tps ol{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
+.tps li{break-inside:avoid;display:flex;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line);font:400 clamp(20px,1.7vw,25px)/1.2 var(--s)}
+.tps li span{font:500 12px var(--b);color:var(--ac);min-width:22px}
+.tps__note{margin-top:24px;font:italic 400 18px/1.5 var(--s);color:var(--soft)}
+
+/* founder */
+.fdr{background:var(--ink);color:var(--paper);margin-top:clamp(90px,11vw,170px);padding-block:clamp(80px,10vw,150px)}
+.fdr .ch__h{border-color:rgba(244,240,232,.4)}
+.fdr .k{color:rgba(244,240,232,.6)}
+.fdr__g{display:grid;grid-template-columns:1fr 1.5fr;gap:var(--pad);align-items:start}
+.fdr__p{aspect-ratio:4/5;background:url(shared/img/vahe-portrait.jpg) center/cover;filter:grayscale(.3) sepia(.15)}
+.fdr__cap{font:italic 400 15px var(--s);color:rgba(244,240,232,.6);margin-top:12px}
+.fdr blockquote{margin:0 0 40px;font:300 clamp(32px,3.6vw,56px)/1.12 var(--s);letter-spacing:-.02em}
+.fdr blockquote em{color:var(--ac2)}
+.fdr dl{display:grid;grid-template-columns:auto 1fr;gap:0;margin:0;border-top:1px solid rgba(244,240,232,.25)}
+.fdr dt,.fdr dd{padding:18px 0;border-bottom:1px solid rgba(244,240,232,.14);margin:0}
+.fdr dt{font:300 clamp(30px,2.8vw,44px)/1 var(--s);color:var(--ac2);padding-right:32px;letter-spacing:-.02em}
+.fdr dd{color:rgba(244,240,232,.8);align-self:center}
+
+/* results + quote */
+.res{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad)}
+.res ul{list-style:none;margin:0;padding:0}
+.res li{padding:16px 0;border-top:1px solid var(--line);font:400 clamp(20px,1.7vw,24px)/1.25 var(--s)}
+.res li::before{content:"—";color:var(--ac);margin-right:14px}
+.qt{margin:0;padding:clamp(28px,3vw,48px);background:var(--card);border:1px solid var(--line)}
+.qt p{font:italic 300 clamp(22px,2vw,30px)/1.35 var(--s);margin:0 0 28px}
+.qt cite{font-style:normal;display:block;font:500 15px var(--b)}.qt cite span{display:block;color:var(--soft);font-weight:400;font-size:14px}
+
+/* pricing table */
+.pt{width:100%;border-collapse:collapse;text-align:left}
+.pt th,.pt td{padding:20px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+.pt thead th{border-bottom:1px solid var(--ink);vertical-align:bottom}
+.pt thead th:first-child{width:24%}
+.pt thead .k{display:block;margin-bottom:10px}
+.pt thead h3{font:400 clamp(22px,1.9vw,28px)/1.1 var(--s);margin:0;letter-spacing:-.015em}
+.pt .hl{background:var(--card)}
+.pt tbody th{font:500 14px var(--b);color:var(--soft)}
+.pr b{display:block;font:300 clamp(34px,3vw,48px)/1 var(--s);letter-spacing:-.02em}
+.pr s{color:var(--soft);font-size:14px}.pr small{display:block;color:var(--soft);font-size:13px;margin-top:4px}
+.pt td{font-size:15.5px}
+.yes{color:var(--ac);font:italic 400 18px var(--s)}
+.no{color:#B9B1A6}
+.pt__note{margin-top:22px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.pt__note p{margin:0;font:italic 400 20px var(--s)}.pt__note p em{color:var(--ac)}
+.ptm{display:none}
+
+/* insights */
+.ins{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+.art{display:grid;gap:14px;align-content:start}
+.art__i{aspect-ratio:4/3;background-size:cover;background-position:center;filter:sepia(.25) saturate(.8)}
+.art .k{display:flex;justify-content:space-between}.art .k i{font-style:normal;border:1px dashed var(--soft);padding:3px 7px;letter-spacing:.06em}
+.art h3{font:400 clamp(22px,2vw,30px)/1.15 var(--s);letter-spacing:-.015em;margin:0}
+.art:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.art p{margin:0;color:var(--soft)}
+.ins .art:first-child .art__i{aspect-ratio:16/11}
+
+/* contact */
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);padding-bottom:clamp(80px,10vw,150px)}
+.ct h2{font:300 clamp(48px,6.6vw,108px)/.98 var(--s);letter-spacing:-.035em;margin:0 0 36px}
+.ct h2 em{font-style:italic;color:var(--ac)}
+.ct dl{margin:0;display:grid;gap:18px}.ct dt{margin:0}.ct dd{margin:4px 0 0;font:400 24px var(--s)}
+.frm{display:grid;gap:0;background:var(--card);border:1px solid var(--line);padding:clamp(24px,3vw,44px)}
+.frm h3{font:400 26px/1.2 var(--s);margin:0 0 10px}
+.frm label{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid var(--line);font:500 12px var(--b);letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.frm input{border:0;background:none;font:400 20px var(--s);color:var(--ink);outline:none;padding:4px 0}
+.frm .btn{margin-top:26px;justify-self:start}
+
+/* footer */
+footer{border-top:1px solid var(--ink)}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--pad);padding-block:56px}
+.ft__l{font:300 clamp(40px,5vw,80px)/1 var(--s);letter-spacing:-.03em}.ft__l i{color:var(--ac)}
+.ft h4{margin:0 0 14px}.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ft a:hover{color:var(--ac)}
+.credit{border-top:1px solid var(--line);padding-block:22px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:13.5px;color:var(--soft)}
+.credit b{color:var(--ink);font-weight:600}
+.credit nav{display:flex;flex-wrap:wrap;gap:8px 22px}.credit a{color:var(--ink);border-bottom:1px solid var(--ac)}
+
+/* mobile nav */
+.mnav{position:fixed;inset:0;z-index:70;background:var(--paper);display:flex;flex-direction:column;padding:20px var(--pad);opacity:0;pointer-events:none;transition:opacity .35s}
+.mnav.open{opacity:1;pointer-events:auto}
+.mnav__t{display:flex;justify-content:space-between;align-items:center}
+.mnav__t button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;font-size:22px;cursor:pointer}
+.mnav nav{display:grid;margin-top:40px}
+.mnav nav a{font:300 40px/1.25 var(--s);border-bottom:1px solid var(--line);padding:6px 0}
+.mnav .btn{margin-top:auto;justify-content:center;height:54px}
+
+.rv{opacity:0;transform:translateY(20px);transition:opacity 1s var(--ease),transform 1s var(--ease)}.rv.in{opacity:1;transform:none}
+
+@media (max-width:1100px){
+  .hd{grid-template-columns:auto 1fr;height:66px}.nav,.hd__r .lang,.hd__r .btn{display:none}.burger{display:inline-flex}.logo{text-align:left;font-size:22px}
+  .ch__h,.lede,.tps,.fdr__g,.res,.ct,.ft{grid-template-columns:1fr}
+  .inc li{grid-template-columns:auto 1fr;gap:6px 20px}.inc p{grid-column:2}
+  .ins{grid-template-columns:1fr}
+  .pt{display:none}.ptm{display:grid;gap:16px}
+  .fdr__p{max-width:420px}
+}
+@media (max-width:640px){
+  .hero__sub{grid-template-columns:1fr;gap:20px}.hero__sub .r{justify-self:start;text-align:left}.hero__sub .c{display:none}
+  .dropcols,.tps ol{columns:1}
+  .fig figcaption{flex-direction:column;gap:4px}
+  .fdr dl{grid-template-columns:1fr}.fdr dt{padding-bottom:4px;border:0}
+  .cls span{padding:0 12px}
+}
+.ptm .card{background:var(--card);border:1px solid var(--line);padding:24px;display:grid;gap:14px}
+.ptm .card.hl{border-color:var(--ac)}
+.ptm h3{font:400 26px/1.1 var(--s);margin:0}
+.ptm ul{margin:0;padding-left:18px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ribbon"><i>Redesign concept</i> by Eduard Khachatryan · not the official website of Ayvazyan &amp; Partners</div>
+
+<header><div class="w hd">
+  <nav class="nav"><a href="#stay">STAY</a><a href="#topics">Topics</a><a href="#founder">Founder</a><a href="#packages">Packages</a></nav>
+  <a class="logo" href="#">Ayvazyan <i>&amp;</i> Partners</a>
+  <div class="hd__r"><span class="lang"><b>EN</b> · ՀՅ · RU</span><a class="btn" href="#contact">Free consultation</a><button class="burger" data-menu aria-label="Menu"><span></span></button></div>
+</div></header>
+
+<div class="mnav" id="mnav">
+  <div class="mnav__t"><span class="logo">Ayvazyan <i>&amp;</i> Partners</span><button data-close aria-label="Close">×</button></div>
+  <nav><a href="#stay">STAY program</a><a href="#topics">Topics</a><a href="#founder">Founder</a><a href="#packages">Packages</a><a href="#insights">Journal</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn--ac" href="#contact">Free consultation</a>
+</div>
+
+<main>
+<section class="hero"><div class="w">
+  <span class="k rv">Sales · Management · Corporate training · Yerevan</span>
+  <h1 class="rv">A partner for your business, <em>all year long.</em></h1>
+  <div class="hero__sub">
+    <p class="rv">STAY gives your company a business trainer and a business advisor for twelve months, through regular visits or online.</p>
+    <a class="btn btn--ac c rv" href="#contact">Book a free consultation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="r rv">Trusted by Grohe, Henkel, Colgate, Bacardi and leading Armenian companies.</p>
+  </div>
+  <figure class="fig rv"><div class="fig__i" role="img" aria-label="Vahe Rober Ayvazyan leading a training session"></div>
+    <figcaption><span>Vahe Rober Ayvazyan during a STAY session.</span><span>Photo from the company’s current website</span></figcaption></figure>
+</div></section>
+
+<section class="ch"><div class="w">
+  <p class="k cls__k rv">They already trust us</p>
+  <div class="cls rv"><span>Grohe</span><span>Henkel</span><span>Colgate</span><span>Mitsubishi</span><span>Bacardi</span><span>Philip Morris International</span><span>Ameriabank</span><span>Nairi Insurance</span><span>Armenia Wine</span><span>Crown Chemical</span><span>Betek</span><span>ARM Construct</span></div>
+</div></section>
+
+<section class="ch" id="stay"><div class="w">
+  <div class="ch__h"><span class="k rv"><b>I</b>The program</span><h2 class="rv">STAY — Staff &amp; Training <em>All Year.</em></h2></div>
+  <div class="lede">
+    <span></span>
+    <div>
+      <p class="rv">Most trainings end when the seminar ends. STAY is built the other way round: <em>a trainer and an advisor who stay with you</em>, study your team and market, and help you act on what they find.</p>
+      <div class="dropcols rv"><p>The service is delivered through regular visits to your company or online. It combines business courses, consulting in sales, marketing and management, and coaching for the person who leads the company.</p><p>The result, as the company describes it: fast answers and modern solutions to problems in sales, marketing, management and motivation.</p></div>
+    </div>
+  </div>
+  <ol class="inc" style="margin-top:clamp(48px,6vw,90px)">
+    <li class="rv"><span class="n">i.</span><h3>Monthly business courses</h3><p>Regular courses for your team, planned around the goals of the year.</p></li>
+    <li class="rv"><span class="n">ii.</span><h3>Motivation and pay systems</h3><p>Motivation systems and pay mechanisms that reward results.</p></li>
+    <li class="rv"><span class="n">iii.</span><h3>Sales and marketing consulting</h3><p>How you sell, price and promote, from strategy to the sales floor.</p></li>
+    <li class="rv"><span class="n">iv.</span><h3>Management and growth consulting</h3><p>Structure, processes and decisions that let the business grow.</p></li>
+    <li class="rv"><span class="n">v.</span><h3>Coaching for the leader</h3><p>Management coaching directly for the head of the company.</p></li>
+  </ol>
+</div></section>
+
+<section class="ch" id="topics"><div class="w">
+  <div class="ch__h"><span class="k rv"><b>II</b>Training topics</span><h2 class="rv">Ten subjects, <em>each one shaped</em> to your organisation.</h2></div>
+  <div class="tps">
+    <div class="tps__img rv" role="img" aria-label="Participants at a STAY training"></div>
+    <div class="rv">
+      <ol>
+        <li><span>01</span>Sales</li><li><span>02</span>Customer service</li><li><span>03</span>Business communication</li><li><span>04</span>Business negotiations</li><li><span>05</span>Speech and gestures</li>
+        <li><span>06</span>Marketing</li><li><span>07</span>Motivation</li><li><span>08</span>Team building</li><li><span>09</span>Leadership</li><li><span>10</span>Self-management</li>
+      </ol>
+      <p class="tps__note">Each topic is made of many subtopics, which we choose together and fit to the goals of your organisation.</p>
+      <a class="btn" href="#contact">Call for details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="fdr" id="founder"><div class="w">
+  <div class="ch__h"><span class="k rv"><b style="color:var(--ac2)">III</b>The founder</span><h2 class="rv">Why Vahe Rober Ayvazyan is one of the most <em style="color:var(--ac2)">in-demand</em> business experts and trainers.</h2></div>
+  <div class="fdr__g">
+    <div class="rv"><div class="fdr__p" role="img" aria-label="Vahe Rober Ayvazyan"></div><p class="fdr__cap">Vahe Rober Ayvazyan, founder of Ayvazyan &amp; Partners.</p></div>
+    <div class="rv">
+      <blockquote>“The sales, the marketing and the business in general are <em>relations between man and man.</em>”</blockquote>
+      <dl>
+        <dt>1M+</dt><dd>minutes of sales and management courses delivered.</dd>
+        <dt>20</dt><dd>years in executive roles at Armenian and international consulting companies.</dd>
+        <dt>30+</dt><dd>economic models and laws of sales, negotiation and management developed.</dd>
+        <dt>#1</dt><dd>in sales, and author of the APSS certification courses.</dd>
+        <dt>MBA</dt><dd>program lecturer. Courses in demand in the UAE, Russia, Belarus, Georgia, Iran and more.</dd>
+        <dt>A&amp;P</dt><dd>Founded Ayvazyan &amp; Partners, YAMS Business Academy, hotels and restaurants.</dd>
+      </dl>
+    </div>
+  </div>
+</div></section>
+
+<section class="ch" id="results"><div class="w">
+  <div class="ch__h"><span class="k rv"><b>IV</b>Results</span><h2 class="rv">What a year of STAY <em>leaves behind.</em></h2></div>
+  <div class="res">
+    <ul class="rv"><li>Business development and growth</li><li>Effective management and motivation</li><li>Sales growth and higher profit</li><li>Retrained, motivated staff</li><li>Modern sales and marketing solutions</li><li>New service standards</li><li>Coordinated team work</li></ul>
+    <figure class="qt rv"><span class="k" style="display:block;margin-bottom:22px">Why clients trust us</span>
+      <p>“Working with Ayvazyan &amp; Partners, we found our competitive advantages and built on them with great success. The team is very motivated and fast, and Vahe Rober Ayvazyan is a professional and reliable partner.”</p>
+      <cite>G. Nushikyan<span>President, Nushikyan Association</span></cite></figure>
+  </div>
+</div></section>
+
+<section class="ch" id="packages"><div class="w">
+  <div class="ch__h"><span class="k rv"><b>V</b>Packages</span><h2 class="rv">Choose your package and <em>grow the business today.</em></h2></div>
+  <table class="pt rv">
+    <thead><tr><th></th>
+      <th><span class="k">One-time</span><h3>STAY Express consulting</h3></th>
+      <th><span class="k">Monthly</span><h3>STAY Leadership coaching &amp; courses</h3></th>
+      <th class="hl"><span class="k" style="color:var(--ac)">Monthly · full program</span><h3>STAY Management &amp; business development</h3></th></tr></thead>
+    <tbody>
+      <tr><th>Price, AMD</th><td class="pr"><s>1,000,000</s><b>490,000</b><small>one meeting</small></td><td class="pr"><s>1,350,000</s><b>950,000</b><small>per month</small></td><td class="pr hl"><s>8,500,000</s><b>5,950,000</b><small>per month</small></td></tr>
+      <tr><th>Meetings</th><td>One meeting, at your office or ours</td><td>2–4 per month</td><td class="hl">2 business courses per month, plus key meetings</td></tr>
+      <tr><th>Study of team, business, product, market</th><td class="no">—</td><td class="yes">Included</td><td class="yes hl">Included</td></tr>
+      <tr><th>Coaching for the leader</th><td class="no">—</td><td class="yes">Included</td><td class="yes hl">Included</td></tr>
+      <tr><th>Sales &amp; marketing consulting</th><td class="yes">Included</td><td class="yes">Included</td><td class="yes hl">Included</td></tr>
+      <tr><th>Business managed by the A&amp;P team</th><td class="no">—</td><td class="no">—</td><td class="hl">Structure, pay, pricing, marketing, new business, crisis planning</td></tr>
+      <tr><th>Online</th><td class="yes">Available</td><td class="yes">Available</td><td class="hl">To confirm</td></tr>
+      <tr><th></th><td><a class="btn" href="#contact">Choose</a></td><td><a class="btn" href="#contact">Choose</a></td><td class="hl"><a class="btn btn--ac" href="#contact">Choose</a></td></tr>
+    </tbody>
+  </table>
+  <div class="ptm">
+    <div class="card rv"><span class="k">One-time</span><h3>STAY Express consulting</h3><div class="pr"><s>1,000,000 AMD</s><b>490,000 AMD</b><small>one meeting</small></div><ul><li>Meeting at your office or ours</li><li>Development, management, marketing and sales advice</li><li>Ready solutions for a specific goal</li></ul><a class="btn" href="#contact">Choose</a></div>
+    <div class="card rv"><span class="k">Monthly</span><h3>STAY Leadership coaching &amp; courses</h3><div class="pr"><s>1,350,000 AMD</s><b>950,000 AMD</b><small>per month</small></div><ul><li>2–4 meetings per month</li><li>Team, business and market study</li><li>Coaching for the leader, business courses</li></ul><a class="btn" href="#contact">Choose</a></div>
+    <div class="card hl rv"><span class="k" style="color:var(--ac)">Monthly · full program</span><h3>STAY Management &amp; business development</h3><div class="pr"><s>8,500,000 AMD</s><b>5,950,000 AMD</b><small>per month</small></div><ul><li>2 business courses per month</li><li>Coaching and presence at key meetings</li><li>Business managed and developed by the A&amp;P team</li></ul><a class="btn btn--ac" href="#contact">Choose</a></div>
+  </div>
+  <div class="pt__note rv"><p><em>30% off</em> with a one-year contract.</p><span class="k">Prices as published on the company’s current website</span></div>
+</div></section>
+
+<section class="ch" id="insights"><div class="w">
+  <div class="ch__h"><span class="k rv"><b>VI</b>Journal</span><h2 class="rv">Notes on selling, managing <em>and teaching.</em></h2></div>
+  <div class="ins">
+    <a class="art rv" href="#insights"><div class="art__i" style="background-image:url(shared/img/stay-stage.jpg)"></div><span class="k">Sales <i>Sample article</i></span><h3>Why selling is a relationship, not a script</h3><p>What changes when a sales team stops pushing products and starts understanding people.</p></a>
+    <a class="art rv" href="#insights"><div class="art__i" style="background-image:url(shared/img/stay-room.jpg)"></div><span class="k">Training <i>Sample article</i></span><h3>Training all year instead of once a year</h3></a>
+    <a class="art rv" href="#insights"><div class="art__i" style="background:var(--ac);filter:none;display:grid;place-items:center;color:#F4F0E8;font:italic 300 120px/1 var(--s)">&amp;</div><span class="k">Motivation <i>Sample article</i></span><h3>Pay that motivates: building a fair bonus system</h3></a>
+  </div>
+</div></section>
+
+<section class="ch" id="contact"><div class="w ct">
+  <div class="rv"><span class="k"><b>VII</b>Free consultation</span><h2 style="margin-top:26px">Book a call with <em>Vahe Rober Ayvazyan.</em></h2>
+    <dl><div><dt class="k">Phone</dt><dd><a href="tel:+37499581919">+374 99 58 19 19</a></dd></div><div><dt class="k">Email</dt><dd><a href="mailto:info@ayvazyanandpartners.com">info@ayvazyanandpartners.com</a></dd></div><div><dt class="k">Office</dt><dd>Yerevan, Armenia</dd></div></dl></div>
+  <form class="frm rv" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thank you, this is a concept form'">
+    <h3>Request a free consultation</h3>
+    <label>Name *<input></label><label>Organisation *<input></label><label>Phone *<input type="tel"></label><label>Email<input type="email"></label>
+    <button class="btn btn--ac" type="submit">Book a call</button>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="w">
+  <div class="ft">
+    <div class="ft__l">Ayvazyan <i>&amp;</i><br>Partners</div>
+    <div><h4 class="k">Explore</h4><ul><li><a href="#stay">STAY program</a></li><li><a href="#topics">Training topics</a></li><li><a href="#founder">Founder</a></li><li><a href="#packages">Packages</a></li><li><a href="#insights">Journal</a></li></ul></div>
+    <div><h4 class="k">Contact</h4><ul><li><a href="tel:+37499581919">+374 99 58 19 19</a></li><li><a href="mailto:info@ayvazyanandpartners.com">info@ayvazyanandpartners.com</a></li><li>Yerevan, Armenia</li></ul></div>
+  </div>
+  <div class="credit"><span><b>Redesign concept by Eduard Khachatryan.</b> Not the official website of Ayvazyan &amp; Partners. Sample texts are marked.</span>
+    <nav><a href="tel:+37494925544">+374 94 925 544</a><a href="mailto:edkhachatryan.aghvani@gmail.com">edkhachatryan.aghvani@gmail.com</a><a href="#about" data-abx-open>About the designer</a></nav></div>
+</div></footer>
+
+<script>
+const mn=document.getElementById('mnav');document.querySelector('[data-menu]').onclick=()=>mn.classList.add('open');
+mn.querySelectorAll('a,[data-close]').forEach(a=>a.addEventListener('click',()=>mn.classList.remove('open')));
+const rv=document.querySelectorAll('.rv');
+if(navigator.webdriver||!('IntersectionObserver' in window)){rv.forEach(e=>e.classList.add('in'))}
+else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});rv.forEach(e=>io.observe(e))}
+</script>
+<script src="shared/about.js"></script>
+</body>
+</html>
